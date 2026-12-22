@@ -1,0 +1,24 @@
+{
+  "name": "mcp-napper",
+  "version": "1.0.0",
+  "description": "A small MCP stdio server that starts another program only while a tool call runs",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "memory",
+    "wrapper"
+  ],
+  "license": "PolyForm-Strict-1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LAPSrj/mcp-napper.git"
+  },
+  "files": [
+    "bin"
+  ],
+  "scripts": {
+    "build": "bun scripts/build.ts",
+    "test": "cargo test",
+    "prepublishOnly": "bun scripts/build.ts"
+  }
+}

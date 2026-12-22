@@ -1,0 +1,9 @@
+target/
+bin/
+node_modules/
+dist/
+.env
+*.log
+.mcp.json
+CLAUDE.local.md
+.claude/settings.local.json
